@@ -691,3 +691,20 @@ jobs:
           tag_name: jarvis-v${{ github.run_number }}
           name: Jarvis ${{ github.run_number }}
           files: app/build/outputs/apk/debug/app-debug.apk
+          Now Jarvis can have a real conversation with you. I made a new `build.yml` for it. I couldn't test it here, so tell me if the build fails.
+
+**How it works now:**
+1. You say "Jarvis" and it says "Hi, I'm listening."
+2. You ask something and it answers out loud.
+3. It then listens again by itself, so you can keep talking without saying "Jarvis" each time.
+4. It stops listening when you're quiet for a few seconds, or when you say "bye", "stop" or "thank you". After that, say "Jarvis" to start again.
+
+It also asks short follow-up questions now. When you tell it to open an app like YouTube, it opens the app and stops listening, so the video sound isn't mistaken for you.
+
+**To get it:**
+1. Open the **build** file card and copy all the text. If you can't, say "give me copy" and I'll paste it here.
+2. On GitHub, open `.github/workflows/build.yml`, tap the **pencil** icon, select all, paste, and tap **Commit changes** twice.
+3. After 5 to 10 minutes, open the **Releases** page and download the newest `app-debug.apk`.
+4. Uninstall the old Jarvis first, install the new one, and paste your API key again.
+
+This file has everything from before: opening apps, the greeting and the new model name.
